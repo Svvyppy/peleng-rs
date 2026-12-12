@@ -1,3 +1,6 @@
+#![no_std]
+
+mod delay_estimator;
 mod detector;
 
 pub fn add(left: u64, right: u64) -> u64 {
