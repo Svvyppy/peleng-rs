@@ -209,7 +209,10 @@ mod tests {
             Ok(Some([1010, 1039, 1020, 1049]))
         );
         assert_eq!(e.process_block([&[2; 1024]; 4]), Ok(None));
-        assert_eq!(DelayEstimator::delays([10, 8, 10, 13]), [-2i16, 0i16, 3i16]);
+        assert_eq!(
+            DelayEstimator::delays([10, 8, 10, 13]).unwrap(),
+            [-2i16, 0i16, 3i16]
+        );
     }
 
     #[test]
